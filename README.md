@@ -66,8 +66,9 @@ Diseñar e implementar un analizador léxico y sintáctico funcional que permita
 ```bash
 git clone https://github.com/TU-USUARIO/PythonSubset-Transpilador.git
 cd PythonSubset-Transpilador
-
+```
 2. Instalar las dependencias:
-´´´bash
-
+```bash
+python -m pip install -r requirements.txt
+```
 
